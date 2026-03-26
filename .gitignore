@@ -17,3 +17,5 @@ test_videos/
 # OS files
 .DS_Store
 Thumbs.db
+
+venv/

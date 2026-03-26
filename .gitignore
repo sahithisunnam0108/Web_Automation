@@ -1,10 +1,22 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
-# Virtual environment
+# Virtual environments
 venv/
 .env
+.env.*
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Reports & logs
 reports/
@@ -14,8 +26,10 @@ reports/
 Snapshot/
 test_videos/
 
+# IDEs
+.vscode/
+.idea/
+
 # OS files
 .DS_Store
 Thumbs.db
-
-venv/
